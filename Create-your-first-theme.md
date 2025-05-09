@@ -1,5 +1,7 @@
 # Create your first theme
-
+## Step by step
+1. Create a json file
+2. You have to complete with the colors wanted. exemple: 
 ```json
 {
   "color_scheme": {
@@ -21,5 +23,6 @@
   "page_bgcolor": "#213448",           // Background color of the page itself (can override `background`)
   "theme_mode": "dark"                 // Theme mode: "light" or "dark"
 }
-
 ```
+3. import in the theme folder 
+[default.json](https://github.com/user-attachments/files/20118336/default.json)
