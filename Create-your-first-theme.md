@@ -25,4 +25,3 @@
 }
 ```
 3. import in the theme folder 
-[default.json](https://github.com/user-attachments/files/20118336/default.json)
